@@ -24,10 +24,10 @@ const DashboardLayout = ({children}) => { {/*the DashboardPage will come through
               <path d="M14 10l2 2l-2 2"></path>
             </svg>
           </label>
-          <div className="px-4">Navbar Title</div>
+          {/* <div className="px-4">Navbar Title</div> */}
         </nav>
         {/* Page content here */}
-        <div className="p-4">{children}</div> {/*the DashboardPage will be shown here*/}
+        <div className="p-4 flex flex-col flex-1 min-h-[75vh]">{children}</div> {/*the DashboardPage will be shown here*/}
       </div>
 
       <div className="drawer-side is-drawer-close:overflow-visible">
